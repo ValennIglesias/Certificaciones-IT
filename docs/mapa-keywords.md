@@ -276,5 +276,5 @@ Keyword Planner, 16/11/2026, nov 2025 - oct 2026 (moneda ARS; la ubicación no f
 | `comptia network+` | 50.000 | Baja | `redes/comptia-network-plus` (publicada 18/11/2026) |
 | `modelo osi` | 50.000 | Baja | `redes/fundamentos-de-redes-para-certificarte` (sección del modelo OSI) |
 | `que es una vlan` | 5.000 | Baja | `redes/fundamentos-de-redes-para-certificarte` (sección "Qué es una VLAN") |
-| `comandos basicos cisco` | 500 | Baja | Candidata a guía propia, pendiente |
+| `comandos basicos cisco` | 500 | Baja | `redes/comandos-basicos-cisco` (publicada 27/11/2026) |
 | `packet tracer ejercicios` | 50 | Baja | `redes/packet-tracer-que-es-y-como-descargarlo` (misma intención) |

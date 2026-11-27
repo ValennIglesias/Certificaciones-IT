@@ -84,7 +84,7 @@ CompTIA vende su propio material, CertMaster, en cuatro versiones: Perform (de 3
 Sin gastar, hay dos recursos que sirven:
 
 - **La base teórica.** La guía de [fundamentos de redes](/redes/fundamentos-de-redes-para-certificarte/) cubre el modelo OSI, el cálculo de subredes, las VLAN y el enrutamiento, que juntos son buena parte de los dos primeros dominios.
-- **La práctica.** [Packet Tracer](/redes/packet-tracer-que-es-y-como-descargarlo/) es de Cisco, pero las VLAN, las rutas estáticas, OSPF y NAT son los mismos conceptos en cualquier marca; lo que cambia son los comandos. Armar la red y romperla a propósito es el mejor entrenamiento para el dominio de resolución de problemas.
+- **La práctica.** [Packet Tracer](/redes/packet-tracer-que-es-y-como-descargarlo/) es de Cisco, pero las VLAN, las rutas estáticas, OSPF y NAT son los mismos conceptos en cualquier marca; lo que cambia son los comandos, que en Cisco están en la guía de [comandos básicos de Cisco](/redes/comandos-basicos-cisco/). Armar la red y romperla a propósito es el mejor entrenamiento para el dominio de resolución de problemas.
 
 Antes de comprar material, verificá que sea de la V9 (N10-009): con un retiro estimado para 2027, todavía circula contenido de la versión anterior.
 

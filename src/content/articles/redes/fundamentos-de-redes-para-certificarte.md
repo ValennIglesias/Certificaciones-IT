@@ -88,7 +88,7 @@ Cisco Packet Tracer es gratuito: se descarga desde un curso corto de Cisco Netwo
 PC1 --- SW1 --- R1 --- R2 --- SW2 --- PC2
 ```
 
-Un primer ejercicio que recomiendo: armar esa topología, asignar subredes distintas a cada lado (por ejemplo, dos /26 calculadas como arriba) y lograr que PC1 le haga ping a PC2 con rutas estáticas en los routers. Cuando funcione, reemplazá las rutas estáticas por OSPF. Ese ejercicio solo recorre buena parte del dominio de conectividad IP del CCNA.
+Un primer ejercicio que recomiendo: armar esa topología, asignar subredes distintas a cada lado (por ejemplo, dos /26 calculadas como arriba) y lograr que PC1 le haga ping a PC2 con rutas estáticas en los routers. Cuando funcione, reemplazá las rutas estáticas por OSPF; los comandos para las dos cosas están en la guía de [comandos básicos de Cisco](/redes/comandos-basicos-cisco/). Ese ejercicio solo recorre buena parte del dominio de conectividad IP del CCNA.
 
 ## Por dónde seguir
 

@@ -19,7 +19,7 @@ En corto:
 
 ## Qué es Packet Tracer
 
-Cisco lo presenta como una herramienta de simulación y visualización de redes: un laboratorio virtual para practicar redes, IoT y ciberseguridad sin hardware. En la práctica, arrastrás los equipos a un área de trabajo, los conectás con cables y los configurás como si fueran reales. Los routers y switches de Cisco se configuran por línea de comandos, con los comandos de IOS, el sistema de esos equipos.
+Cisco lo presenta como una herramienta de simulación y visualización de redes: un laboratorio virtual para practicar redes, IoT y ciberseguridad sin hardware. En la práctica, arrastrás los equipos a un área de trabajo, los conectás con cables y los configurás como si fueran reales. Los routers y switches de Cisco se configuran por línea de comandos, con los comandos de IOS, el sistema de esos equipos. Los más usados están en la guía de [comandos básicos de Cisco](/redes/comandos-basicos-cisco/).
 
 También es la herramienta que usan los cursos de NetAcad para sus actividades prácticas, así que si vas a cursar la ruta de redes o la serie CCNA, lo vas a necesitar igual.
 

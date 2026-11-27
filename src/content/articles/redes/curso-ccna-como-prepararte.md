@@ -113,7 +113,7 @@ Acá el examen pide leer la tabla de enrutamiento, configurar rutas estáticas y
 - **Leer mal la tabla.** Cuando varias rutas coinciden con el destino, gana la de prefijo más largo, es decir, la más específica. Si el prefijo es el mismo, deciden la distancia administrativa y después la métrica.
 - **Vecinos OSPF que no se forman.** Lo primero a revisar es que las dos puntas estén en la misma subred y la misma área, con los mismos temporizadores hello y dead.
 
-Para revisar, `show ip interface brief` muestra el estado y la IP de cada interfaz; `show ip route`, la tabla de enrutamiento, y `show ip ospf neighbor`, los vecinos OSPF.
+Para revisar, `show ip interface brief` muestra el estado y la IP de cada interfaz; `show ip route`, la tabla de enrutamiento, y `show ip ospf neighbor`, los vecinos OSPF. El resto de los comandos, con ejemplos, está en la guía de [comandos básicos de Cisco](/redes/comandos-basicos-cisco/).
 
 ## Errores comunes al elegir curso
 
